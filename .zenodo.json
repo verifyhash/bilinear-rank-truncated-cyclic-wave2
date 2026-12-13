@@ -1,0 +1,32 @@
+{
+  "title": "Explicit Bilinear Multiplication Tensors for Truncated, Cyclic, Negacyclic, and Primary Jet Algebras over F_2, F_3, and F_5 (Wave 2)",
+  "upload_type": "software",
+  "description": "31 explicitly verified bilinear multiplication tensors over F_2, F_3, and F_5 via CRT-boundary-jet, quadratic-tower, and sharp deg(S)=2d+1 genus-2 hyperelliptic Riemann-Roch constructions, including F_2 truncated T_12..T_24 and C_16, rank-8 F_9[t]/(t^2) over F_3, symmetric rank-26 F_27[t]/(t^3) and rank-29 F_243[t]/(t^2) via X_67/F_3, symmetric CRT tensors for C_12^-, C_15, C_15^-, C_24, C_24^- over F_3, and genus-2 symmetric rank-32 dimension-12 jet rings plus C_30 and C_30^- over F_5.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "truncated polynomial multiplication",
+    "cyclic convolution",
+    "negacyclic convolution",
+    "jet rings",
+    "Riemann-Roch",
+    "hyperelliptic curves",
+    "finite fields"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/bilinear-rank-truncated-cyclic-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

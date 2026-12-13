@@ -1,0 +1,13 @@
+# Explicit Bilinear Multiplication Tensor over F_3
+# Algebra: F_9[t]/(t^2) ~= F_3[x]/((x^2+1)^2)
+# Modulus (c_0..c_4): 1 0 2 0 1
+# Dimension: 4 | Rank: 8 | Symmetric (U=V): No
+# Format: u_0..u_3 v_0..v_3 w_0..w_3 (entries in F_3)
+1120 1120 0202
+1211 1020 0020
+0122 1221 2211
+0010 1122 0211
+1102 0102 1012
+1022 1212 1111
+1121 0011 2121
+0100 1102 1010
